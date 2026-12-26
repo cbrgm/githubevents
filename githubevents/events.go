@@ -10,7 +10,7 @@ package githubevents
 import (
 	"context"
 	"fmt"
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 	"golang.org/x/sync/errgroup"
 	"net/http"
 	"sync"
